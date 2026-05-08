@@ -1,0 +1,41 @@
+{
+  "name": "@sumidoc/frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@sumidoc/shared": "workspace:*",
+    "@tiptap/extension-collaboration": "^2.22.3",
+    "@tiptap/extension-collaboration-cursor": "^2.22.3",
+    "@tiptap/extension-link": "^2.22.3",
+    "@tiptap/extension-placeholder": "^2.22.3",
+    "@tiptap/extension-task-item": "^2.22.3",
+    "@tiptap/extension-task-list": "^2.22.3",
+    "@tiptap/extension-typography": "^2.22.3",
+    "@tiptap/pm": "^2.22.3",
+    "@tiptap/starter-kit": "^2.22.3",
+    "@tiptap/vue-3": "^2.22.3",
+    "@hocuspocus/provider": "^3.4.4",
+    "nanoid": "^5.1.5",
+    "pinia": "^3.0.3",
+    "vue": "^3.5.16",
+    "vue-router": "^4.5.1",
+    "y-indexeddb": "^9.0.12",
+    "yjs": "^13.6.27"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.15",
+    "@tailwindcss/vite": "^4.1.10",
+    "@vitejs/plugin-vue": "^6.0.6",
+    "tailwindcss": "^4.1.10",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.10",
+    "vue-tsc": "^2.2.10"
+  }
+}

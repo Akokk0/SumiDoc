@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.env
+.env.local
+
+# SQLite
+apps/backend/data/*.db
+
+# pnpm
+.pnpm-store/
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/

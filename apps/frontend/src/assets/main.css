@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  /* 主色 - 樱花粉 */
+  --color-sumi-50: #fff5f8;
+  --color-sumi-100: #ffe0eb;
+  --color-sumi-200: #ffc2d4;
+  --color-sumi-300: #ff94b8;
+  --color-sumi-400: #f472a0;
+  --color-sumi-500: #e8558a;
+  --color-sumi-600: #c93d72;
+  --color-sumi-700: #a82e5d;
+
+  /* 辅色 - 淡紫 */
+  --color-yume-50: #f5f3ff;
+  --color-yume-100: #ede8ff;
+  --color-yume-200: #ddd6fe;
+  --color-yume-300: #c4b5fd;
+  --color-yume-400: #a78bfa;
+  --color-yume-500: #8b5cf6;
+
+  /* 中性 - 米白灰 */
+  --color-petal-50: #fdfcfb;
+  --color-petal-100: #f5f0ed;
+  --color-petal-200: #e8e0db;
+  --color-petal-300: #d4c9c2;
+  --color-petal-400: #b0a09a;
+  --color-petal-500: #8c7a74;
+  --color-petal-700: #5a4a46;
+  --color-petal-900: #2d1f27;
+
+  /* 字体 */
+  --font-sans: 'M PLUS Rounded 1c', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-serif: 'Noto Serif SC', 'Source Han Serif SC', Georgia, serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* 圆角 */
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-3xl: 1.5rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-sumi-50);
+  color: var(--color-petal-900);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-sumi-200);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-sumi-300);
+}
